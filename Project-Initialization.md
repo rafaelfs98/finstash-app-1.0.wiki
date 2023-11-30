@@ -16,8 +16,6 @@ The **Project Initialization** phase has been successfully completed, laying the
 4. **Creation and Editing of Necessary Files:**
    - All necessary files for the project have been created and edited, ensuring a well-organized project structure.
 
-## Next Steps
 
-The successful completion of the Project Initialization phase sets the stage for subsequent development tasks. The next steps may include integrating MantineUI components, setting up React Router, implementing a basic dashboard.
 
 Please refer to the [project board](https://github.com/users/rafaelfs98/projects/3) for an overview of upcoming tasks and milestones.

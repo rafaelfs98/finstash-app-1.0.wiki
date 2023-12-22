@@ -1,6 +1,6 @@
 ## Overview
 
-This documentation provides a comprehensive overview of the recently completed milestone, focusing on the implementation of essential pages for the project. The milestone aimed to establish a robust foundation for efficient information management, including pages for Recipes, Expenses, Shopping List, and a Home page summarizing expenses and revenues.
+This documentation provides a comprehensive overview of the recently completed [milestone](https://github.com/rafaelfs98/finstash-app-1.0/milestone/4), focusing on the implementation of essential pages for the project. The milestone aimed to establish a robust foundation for efficient information management, including pages for Recipes, Expenses, Shopping List, and a Home page summarizing expenses and revenues.
 
 ## Implemented Features
 
@@ -43,6 +43,5 @@ With the completion of this milestone, the following steps are recommended for o
 
 The successful implementation of these pages represents a significant step forward in the project's development. The foundation laid during this milestone provides a solid structure for users to manage crucial information effectively.
 
-Thank you for your dedication and effort in achieving this milestone!
 
 --- 

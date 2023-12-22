@@ -1,6 +1,6 @@
 ## Overview
 
-This milestone [Implementation of Registration Pages](https://github.com/rafaelfs98/finstash-app-1.0/milestone/3) marks the successful implementation of crucial registration pages within our project. The primary objective is to empower users with the ability to manage essential elements such as categories, accounts, income sources, expense sources, and tags. Each registration page has been meticulously designed and developed to facilitate seamless data entry and organization within the system.
+This milestone [Implementation of Registration Pages](https://github.com/rafaelfs98/finstash-app-1.0/milestone/3) marks the successful implementation of crucial registration pages within our project. The primary objective is to empower users with the ability to manage essential elements such as categories, income sources and expense sources. Each registration page has been meticulously designed and developed to facilitate seamless data entry and organization within the system.
 
 ## Objectives
 

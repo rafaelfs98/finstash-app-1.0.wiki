@@ -65,9 +65,3 @@ To get started with FINSTASH, follow these steps:
 
 Feel free to explore FINSTASH, customize it according to your needs, and take control of your finances!
 
-## Contributions
-
-We welcome contributions from the community. If you find a bug, have a feature request, or want to contribute in any way, please open an issue or submit a pull request.
-
-Happy financial management with FINSTASH! 🚀
-

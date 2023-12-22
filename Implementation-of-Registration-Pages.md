@@ -9,12 +9,6 @@ This milestone [Implementation of Registration Pages](https://github.com/rafaelf
 #### Description
 The Category Registration Page allows users to effortlessly add, edit, and delete categories. The user interface has been crafted to ensure an intuitive and efficient experience in managing categories.
 
-
-### 2. Account Registration
-
-#### Description
-The Account Registration Page provides users with the capability to create, modify, and delete accounts associated with the system. The focus is on maintaining consistency and security in account management operations.
-
 ### 3. Income Source Registration
 
 #### Description
@@ -25,11 +19,6 @@ The Income Source Registration Page allows users to specify and manage various s
 #### Description
 The Expense Source Registration Page facilitates the recording and management of different sources of expenses or resource output. Controls have been implemented to prevent errors and duplicates in expense information.
 
-
-### 5. Tag Registration
-
-#### Description
-The Tag Registration Page enables users to categorize and organize transactions, expenses, or revenues based on specific tags. Multiple tags can be associated with a single transaction for enhanced categorization.
 
 
 ## Conclusion

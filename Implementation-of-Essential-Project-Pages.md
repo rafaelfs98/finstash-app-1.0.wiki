@@ -1,6 +1,6 @@
 ## Overview
 
-This documentation provides a comprehensive overview of the recently completed milestone, focusing on the implementation of essential pages for the project on GitHub. The milestone aimed to establish a robust foundation for efficient information management, including pages for Recipes, Expenses, Shopping List, and a Home page summarizing expenses and revenues.
+This documentation provides a comprehensive overview of the recently completed milestone, focusing on the implementation of essential pages for the project. The milestone aimed to establish a robust foundation for efficient information management, including pages for Recipes, Expenses, Shopping List, and a Home page summarizing expenses and revenues.
 
 ## Implemented Features
 

@@ -51,7 +51,7 @@ We are planning to establish an official backend using [Spring Boot](https://spr
 
 ### Database Diagram
 
-![Alt text](/public/bd.png)
+![Alt text](https://github.com/rafaelfs98/finstash-app-1.0/blob/main/public/bd.png)
 
 
 ## Getting Started

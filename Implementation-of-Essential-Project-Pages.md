@@ -6,12 +6,11 @@ This documentation provides a comprehensive overview of the recently completed m
 
 ### 1. Recipes Page
 
-The Recipes page has been successfully implemented, allowing users to add, view, and edit recipes. It includes a categorization feature for better organization.
+The Recipes page has been successfully implemented, allowing users to add, view, and edit recipes.
 
 ### 2. Expenses Page
 
-The Expenses page has been created, enabling users to add, view, and edit expenses. Categorization options have been implemented to facilitate financial analysis.
-
+The Expenses page has been created, enabling users to add, view, and edit expenses.
 ### 3. Shopping List Page
 
 A dedicated page for the Shopping List has been developed, enabling users to add, view, and remove items. Integration with other pages ensures a seamless connection between purchases and expenses.
